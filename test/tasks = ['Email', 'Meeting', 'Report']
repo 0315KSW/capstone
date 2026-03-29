@@ -1,0 +1,9 @@
+tasks = ['Email', 'Meeting', 'Report']
+
+# 1. 인덱스를 지정하여 삭제 
+
+first_task = tasks.pop(0)
+
+print(f"삭제된 항목: {first_task}")
+
+print(f"남은 리스트: {tasks}")

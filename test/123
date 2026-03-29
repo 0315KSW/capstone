@@ -1,0 +1,7 @@
+tasks = ['Email', 'Meeting', 'Report']
+
+# 2. 인덱스 없이 사용 (마지막 항목 삭제)
+
+last_task = tasks.pop()
+
+print(f"마지막 항목 삭제: {last_task}")
