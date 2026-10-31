@@ -1,0 +1,30 @@
+{
+  "description": "Local keypoint preprocessing prototypes, copied without content changes",
+  "files": [
+    {
+      "file": "json_to_npy.py",
+      "bytes": 1353,
+      "sha256": "ef2e807e25272a9d3e3933d7140c1dda76f00c74340abdc3505f146d2f487534"
+    },
+    {
+      "file": "json_to_npy_all.py",
+      "bytes": 3384,
+      "sha256": "ef76ce788b3e3b0d3ca8fa93a24a275afafc4fdde3d8d9dfd027ef7e22980b3a"
+    },
+    {
+      "file": "json_to_npy_Switching.py",
+      "bytes": 3677,
+      "sha256": "7bcfb43b2417e4027f98125cf20b2ba5b6f9771181236b5c2d7826bf76a7471a"
+    },
+    {
+      "file": "check_npy.py",
+      "bytes": 197,
+      "sha256": "be92bbd188b94f157942e05d166e1b8b110a32798340a49ba9f293ea5fc21aad"
+    },
+    {
+      "file": "check_npy_v1.py",
+      "bytes": 622,
+      "sha256": "f1ad2b240dd95cf9fddf5fb7ca643826e5ec97c4c0a711719cb75dfa84a9a0a4"
+    }
+  ]
+}
